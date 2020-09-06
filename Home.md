@@ -4,17 +4,17 @@
 
 ## Team Members
 
-Jasmine Washington
+Jasmine Washington (jw42288p@pace.edu)
 <br/>
-Swapnil Kadekar
+Swapnil Kadekar (sk80199n@pace.edu)
 <br/>
-Briana Figueroa
+Briana Figueroa (bf37913n@pace.edu)
 <br/>
-Morgan Franklin
+Morgan Franklin (mf31925p@pace.edu)
 <br/>
-Alan Singleton
+Alan Singleton (as55450n@pace.edu)
 <br/>
-Sayema Islam
+Sayema Islam (si54044p@pace.edu)
 
 ***
 
