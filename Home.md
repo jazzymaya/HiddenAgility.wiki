@@ -1,4 +1,4 @@
-### Welcome to the HiddenAgility wiki!
+# Welcome to the HiddenAgility wiki!
 
 ***
 
