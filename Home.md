@@ -1,14 +1,19 @@
-# Welcome to the HiddenAgility wiki!
+``# Welcome to the HiddenAgility wiki!
 
 ***
 
 ## Team Members
 
 Jasmine Washington
+<br/>
 Swapnil Kadekar
+<br/>
 Briana Figueroa
+<br/>
 Morgan Franklin
+<br/>
 Alan Singleton
+<br/>
 Sayema Islam
 
 ***
