@@ -6,9 +6,8 @@
 
 <table style="padding:10px">
   <tr>
-    <td><img src="./TeamPhotos/Jasmine.jpg"  width = 279px height = 496px ></td>
+    <td><img src="./TeamPhotos/Jasmine.jpg" width = 279px height = 496px ></td>
     <td><img src="./TeamPhotos/Sayema.jpg" align="right" width = 279px height = 496px></td>
-   <td><img src="./Scshot/cab_arrived.png" alt="3" width = 288px height = 512px></td>
   </tr>
 </table>
 
