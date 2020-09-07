@@ -10,9 +10,7 @@
     <td><img src="TeamPhotos/Sayema.jpg" align="right" width=279px height=496px></td>
   </tr>
 </table>
-
-[[TeamPhotos/Jasmine.jpg]]
-[[/TeamPhotos/Jasmine.jpg]]
+![](TeamPhotos/Jasmine.jpg)
 
 Jasmine Washington (jw42299p@pace.edu)
 <br/>
