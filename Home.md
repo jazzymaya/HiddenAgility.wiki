@@ -6,7 +6,7 @@
 
 <table style="padding:10px">
   <tr>
-    <td><img src="TeamPhotos/Jasmine.jpg" width=400px height=600px></td>
+    <td><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Jasmine.jpg" width=400px height=600px></td>
     <td><img src="TeamPhotos/Sayema.jpg" align="right" width=400px height=600px></td>
   </tr>
 </table>
