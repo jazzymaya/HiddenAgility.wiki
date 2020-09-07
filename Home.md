@@ -11,6 +11,9 @@
   </tr>
 </table>
 
+[[TeamPhotos/Jasmine.jpg]]
+[[/TeamPhotos/Jasmine.jpg]]
+
 Jasmine Washington (jw42299p@pace.edu)
 <br/>
 Swapnil Kadekar (sk80199n@pace.edu)
