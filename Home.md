@@ -4,7 +4,7 @@
 
 ## Team Members
 
-[[/TeamPhotos/Jasmine.jpg]]
+[[TeamPhotos/Jasmine.jpg]]
 
 <table style="padding:10px">
   <tr>
