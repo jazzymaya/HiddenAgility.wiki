@@ -6,11 +6,10 @@
 
 <table style="padding:10px">
   <tr>
-    <td><img src="TeamPhotos/Jasmine.jpg" width=279px height=496px></td>
-    <td><img src="TeamPhotos/Sayema.jpg" align="right" width=279px height=496px></td>
+    <td><img src="TeamPhotos/Jasmine.jpg" width=400px height=600px></td>
+    <td><img src="TeamPhotos/Sayema.jpg" align="right" width=400px height=600px></td>
   </tr>
 </table>
-![](TeamPhotos/Jasmine.jpg)
 
 Jasmine Washington (jw42299p@pace.edu)
 <br/>
