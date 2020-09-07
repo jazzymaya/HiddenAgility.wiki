@@ -4,6 +4,8 @@
 
 ## Team Members
 
+[[/TeamPhotos/Jasmine.jpg]]
+
 <table style="padding:10px">
   <tr>
     <td><img src="/TeamPhotos/Jasmine.jpg" width=279px height=496px></td>
