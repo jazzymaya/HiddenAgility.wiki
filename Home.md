@@ -18,8 +18,6 @@
 Swapnil Kadekar (sk80199n@pace.edu)
 <br/>
 Morgan Franklin (mf31925p@pace.edu)
-<br/>
-Alan Singleton (as55450n@pace.edu)
 ***
 
 ## Initial Survey Results
