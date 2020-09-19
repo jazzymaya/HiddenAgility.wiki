@@ -7,10 +7,11 @@
 <table border="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width=300px height=600px class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" align="right" width=400px height=600px><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" width=400px height=600px><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
 </tr>
 <tr>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" align="right" width=500px height=600px><p>Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)</p></td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width=500px height=600px><br />Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)</td>
+<td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Alan.png" width=500px height=600px><br />Alan Singleton (<a href="as55450n@pace.edu">as55450n@pace.edu</a>)</td>
   </tr>
 </table>
 
