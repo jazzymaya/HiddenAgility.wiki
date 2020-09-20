@@ -16,11 +16,9 @@
 
 <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width=600px height=600px><br />Morgan Franklin (<a href="mailto:mf31925p@pace.edu">mf31925p@pace.edu</a>)</td>
+     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.JPG" width=600px height=600px><br />Swapnil Kadekar (<a href="mailto:sk80199n@pace.edu">sk80199n@pace.edu</a>)</td>
   </tr>
 </table>
-
-Swapnil Kadekar (sk80199n@pace.edu)
-***
 
 ## Initial Survey Results
 
