@@ -13,11 +13,13 @@
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width=500px height=600px><br />Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)</td>
 <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Alan.png" width=500px height=600px><br />Alan Singleton (<a href="as55450n@pace.edu">as55450n@pace.edu</a>)</td>
   </tr>
+
+<tr>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width=500px height=600px><br />Morgan Franklin (<a href="mailto:mf31925p@pace.edu">mf31925p@pace.edu</a>)</td>
+  </tr>
 </table>
 
 Swapnil Kadekar (sk80199n@pace.edu)
-<br/>
-Morgan Franklin (mf31925p@pace.edu)
 ***
 
 ## Initial Survey Results
