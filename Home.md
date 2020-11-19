@@ -4,8 +4,6 @@
 
 ## Project Description
 
-***
-
 Our project for CS 691 is a web application called, "SymCheck". This is a self-diagnosis symptom checker application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks they have chicken pox will be able to upload an image of the illness and submit it to our application. It will then tell the user if their condition is actually chicken pox or not. 
 
 ***
@@ -28,9 +26,9 @@ Our project for CS 691 is a web application called, "SymCheck". This is a self-d
   </tr>
 </table>
 
-## CS 691 Fall 2020 Deliverables
-
 ***
+
+## CS 691 Fall 2020 Deliverables
 
 ### Presentations
 1. [Deliverable 1 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pptx)
