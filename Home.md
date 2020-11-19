@@ -38,10 +38,11 @@ Please view our page, "[Project Deliverables](https://github.com/jazzymaya/Hidde
 3. [Deliverable 3 Technical Document](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Document PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
-## Sprint Burndown Charts
-1. [Sprint 1 Burndown](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
-2. [Sprint 2 Burndown](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
-3. [Sprint 3 Burndown](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
+## Sprint Burndown Charts and Completed Tasks
+1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
+2. [Sprint 2 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
+3. [Sprint 3 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
+4. [Sprint 4 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
 ***
 
