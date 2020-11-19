@@ -2,6 +2,14 @@
 
 ***
 
+## Project Description
+
+***
+
+Our project for CS 691 is a web application called, "SymCheck". This is a self-diagnosis symptom checker application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks they have chicken pox will be able to upload an image of the illness and submit it to our application. It will then tell the user if their condition is actually chicken pox or not. 
+
+***
+
 ## Team Members
 
 <table border="0">
@@ -20,15 +28,11 @@
   </tr>
 </table>
 
-# Project Description
-
-Our project for CS 691 is a web application called, "SymCheck". This is a self-diagnosis symptom checker application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks they have chicken pox will be able to upload an image of the illness and submit it to our application. It will then tell the user if their condition is actually chicken pox or not. 
-
-# CS 691 Fall 2020 Deliverables
+## CS 691 Fall 2020 Deliverables
 
 ***
 
-## Presentations
+### Presentations
 1. [Deliverable 1 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pptx)
 <br />1a. [Deliverable 1 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 2. [Deliverable 2 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pptx)
@@ -36,7 +40,7 @@ Our project for CS 691 is a web application called, "SymCheck". This is a self-d
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Paper PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
-## Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
