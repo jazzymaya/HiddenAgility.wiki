@@ -35,8 +35,8 @@ Please view our page, "[Project Deliverables](https://github.com/jazzymaya/Hidde
 <br />1a. [Deliverable 1 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 2. [Deliverable 2 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pptx)
 <br />2a. [Deliverable 2 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pdf)
-3. [Deliverable 3 Technical Document](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
-<br />3a. [Deliverable 3 Technical Document PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
+3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
+<br />3a. [Deliverable 3 Technical Paper PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
 ## Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
