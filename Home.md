@@ -40,6 +40,8 @@ Our project for CS 691 is a web application called, "SymCheck". This is a self-d
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Paper Draft PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
+4. [Deliverable 4 Video Presentation](https://youtu.be/PThNVUa1L5A)
+<br />4a. 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
