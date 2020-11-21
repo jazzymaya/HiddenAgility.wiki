@@ -1,4 +1,4 @@
-# Welcome to the HiddenAgility wiki!
+# SymCheck - Pace University Capstone Project
 
 ***
 
@@ -27,6 +27,9 @@ Our project for CS 691 is a web application called, "SymCheck". This is a self-d
 </table>
 
 ***
+
+## Project Design
+
 
 ## CS 691 Fall 2020 Deliverables
 
