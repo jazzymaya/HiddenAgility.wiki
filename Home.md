@@ -31,6 +31,10 @@ Our project for CS 691 is a web application called, "SymCheck". This is a self-d
 ## Project Design
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheck.png)
 
+The frontend of SymCheck includes HTML, CSS, and Javascript. Users will be able to view and interact with SymCheck within all supported browsers.
+The backend of the SymCheck is implemented with Django as its web framework. And the machine learning algorithm developed has been implemented using the Keras library with TensorFlow as its backend engine.
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.PNG)
+
 
 ## CS 691 Fall 2020 Deliverables
 
