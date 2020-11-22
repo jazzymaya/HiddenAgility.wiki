@@ -80,6 +80,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ### Original User Stories
 [User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
+[Story Pointing Board(https://miro.com/app/board/o9J_kifIw0o=/)
 
 ### Original SymCheck Acceptance Criteria
 [Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
