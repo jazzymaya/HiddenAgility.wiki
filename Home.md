@@ -86,11 +86,11 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ### Original SymCheck Acceptance Criteria
 [Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
 <br/>
-[Acceptance Criteria Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx)
+[Acceptance Criteria Excel File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx)
 
 ### SymCheck Application Test Cases
 [Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.pdf)
 <br/>
-[Test Cases Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx)
+[Test Cases Excel File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx)
 
 ***
