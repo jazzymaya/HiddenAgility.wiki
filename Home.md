@@ -39,7 +39,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ***
 
-## CS 691 Fall 2020 Deliverables
+## CS691, Fall 2020: Deliverables
 
 ### Presentations
 1. [Deliverable 1 Video Presentation](https://youtu.be/WXAEH9KPheY)
@@ -76,7 +76,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ***
 
-## CS 691 Fall 2020, Additional Project Artifacts
+## CS691, Fall 2020: Additional Project Artifacts
 
 ### Original User Stories
 [User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
