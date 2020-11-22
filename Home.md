@@ -4,7 +4,7 @@
 
 ## Project Description
 
-Our project for CS 691 is a web application called, "SymCheck". This is a self-diagnosis symptom checker application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks they have chicken pox will be able to upload an image of the illness and submit it to our application. It will then tell the user if their condition is actually chicken pox or not. 
+Our project for CS 691 is a web application called "SymCheck". This is a self-diagnosing, symptom checking application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks he or she has chickenpox would be able to upload an image of the illness and submit it to our application. The application would then tell the user if his or her condition actually identifies as chickenpox or not. 
 
 ***
 
@@ -66,6 +66,17 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ### User Manual
 [User Manual](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.pdf)
+
+### Original User Stories
+[User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
+
+### Original SymCheck Acceptance Criteria
+[Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
+[Acceptance Criteria Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx)
+
+### SymCheck Application Test Cases
+[Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.pdf)
+[Test Cases Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx)
 ***
 
 
