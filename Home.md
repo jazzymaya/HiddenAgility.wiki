@@ -78,6 +78,13 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ## CS691, Fall 2020: Additional Project Artifacts
 
+### Original Product Personas
+[Persona 1](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%201.pdf)
+<br/>
+[Persona 2](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%202.pdf)
+<br/>
+[Persona 3](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%203.pdf)
+
 ### Original User Stories
 [User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
 <br/>
