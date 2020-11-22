@@ -51,6 +51,9 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Paper Draft PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
+4. Deliverable 4 Presentation Coming Soon!
+<br />4a. PowerPoint PDF Coming Soon!
+<br />4b. Presentation File Coming Soon!
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
@@ -61,22 +64,27 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ### Application Demo
 [Application Demo](https://youtu.be/PThNVUa1L5A)
 
-### Installation Manual
+### Application Manuals
 [Installation Manual](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Installation%20Manual.pdf)
-
-### User Manual
+<br/>
 [User Manual](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.pdf)
 
-### Original User Stories
+### Technical Paper
+[Final Technical Paper PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.pdf)
+<br/>
+[Final Technical Paper MS Word Document](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.docx)
+
+###### Original User Stories
 [User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
 
-### Original SymCheck Acceptance Criteria
+###### Original SymCheck Acceptance Criteria
 [Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
+<br/>
 [Acceptance Criteria Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx)
 
-### SymCheck Application Test Cases
+###### SymCheck Application Test Cases
 [Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.pdf)
+<br/>
 [Test Cases Excel Workbook](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx)
+
 ***
-
-
