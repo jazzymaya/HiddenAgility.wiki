@@ -82,6 +82,10 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 [User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
 <br/>
 [Story Pointing Board](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
+<br/>
+[User Stories Spreadsheet (PDF)](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf)
+<br/>
+[User Stories Spreadsheet (Excel File)](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx)
 
 ### Original SymCheck Acceptance Criteria
 [Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
