@@ -40,9 +40,10 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ### Presentations
 1. [Watch Deliverable 1 Video Presentation](https://youtu.be/WXAEH9KPheY) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4)
+<a href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4" download target="_blank"> HTML test Click here to download mp4 File</a>
 <br />1a. [Deliverable 1 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 <br />1b. [Deliverable 1 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pptx)
-2. [Watch Deliverable 2 Video Presentation](https://youtu.be/0t0LnGn93Ek) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4)
+2. [Watch Deliverable 2 Video Presentation](https://youtu.be/0t0LnGn93Ek) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4">Download FILE</a>
 <br />2a. [Deliverable 2 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pdf)
 <br />2b. [Deliverable 2 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pptx)
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
