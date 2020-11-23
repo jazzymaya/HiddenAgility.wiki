@@ -48,7 +48,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Paper Draft PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
-4. _Deliverable 4 Presentation Coming Soon!_
+4. [Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28)
 <br />4a. _PowerPoint PDF Coming Soon!_
 <br />4b. _Presentation File Coming Soon!_
 
