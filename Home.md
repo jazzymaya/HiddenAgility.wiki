@@ -34,6 +34,8 @@ Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width="100" class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" width="150"><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
 <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="150"><br />Alan Singleton (<a href="as55450n@pace.edu">as55450n@pace.edu</a>)</td>
+</tr>
+<tr>
 <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="200"><br />Swapnil Kadekar (<a href="mailto:sk80199n@pace.edu">sk80199n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width="240"><br />Morgan Franklin (<a href="mailto:mf31925p@pace.edu">mf31925p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width="220"><br />Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)</td>
