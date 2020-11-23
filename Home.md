@@ -49,8 +49,8 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 <br />3a. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%203/Deliverable3.docx">Download Technical Paper Draft as Word Document</a>
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
 4. [Watch Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Deliverable4Presentation.mp4">Click here to download mp4 File</a>
-<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pdf)
-<br />4b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Deliverable4Slides.pdf)
+<br />4b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Deliverable4Slides.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
@@ -64,7 +64,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ### Application Manuals
 **Installation Manual**
 <br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 <br/>
 <br/>
 **User Manual**
