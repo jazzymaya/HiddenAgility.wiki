@@ -9,9 +9,21 @@ Our project for CS 691 is a web application called "SymCheck". This is a self-di
 ***
 
 ## Team Members
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub><sup>Jasmine</sup></sub><br />&nbsp;&nbsp;&nbsp;<sub><sup>Washington</sup>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub><sub><sup>Sayema Islam</sup></sub>
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/HiddenAgilityCollage.jpg)
-&nbsp;&nbsp;&nbsp;<sub><sup><sub><sup>(<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</sup></sub></sup></sub>
+
+Left to Right:
+<br />
+Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)
+<br />
+Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)
+<br />
+Alan Singleton (<a href="as55450n@pace.edu">as55450n@pace.edu</a>)
+<br />
+Swapnil Kadekar (<a href="mailto:sk80199n@pace.edu">sk80199n@pace.edu</a>)
+<br />
+Morgan Franklin (<a href="mailto:mf31925p@pace.edu">mf31925p@pace.edu</a>)
+<br />
+Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)
 
 
 
