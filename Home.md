@@ -40,7 +40,6 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ### Presentations
 1. [Watch Deliverable 1 Video Presentation](https://youtu.be/WXAEH9KPheY) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4)
-<a href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4" download target="_blank"> HTML test Click here to download mp4 File</a>
 <br />1a. [Deliverable 1 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 <br />1b. [Deliverable 1 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pptx)
 2. [Watch Deliverable 2 Video Presentation](https://youtu.be/0t0LnGn93Ek) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4">Download FILE</a>
