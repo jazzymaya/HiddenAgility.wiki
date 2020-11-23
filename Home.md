@@ -40,6 +40,14 @@ Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)
   </tr>
 </table>
 
+
+
+
+<p float="left">
+  <img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="100" />
+  <img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="100" /> 
+  <img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width="100" />
+</p>
 ***
 
 ## Project Design
