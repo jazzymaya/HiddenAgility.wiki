@@ -86,13 +86,11 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 [Persona 3](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%203.pdf)
 
 ### Original User Stories
-[User Stories Board](https://miro.com/app/board/o9J_kldGXok=/)
+[View User Stories Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/User%20Stories%20Board.pdf)
 <br/>
-[Story Pointing Board](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
+[View Story Pointing Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
 <br/>
-[User Stories Spreadsheet PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf)
-<br/>
-[User Stories Spreadsheet Excel File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Original SymCheck Acceptance Criteria
 [View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
