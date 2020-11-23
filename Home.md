@@ -10,6 +10,13 @@ Our project for CS 691 is a web application called "SymCheck". This is a self-di
 
 ## Team Members
 
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/HiddenAgilityCollage.jpg)
+
+
+
+
+
+
 <table border="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width=300px height=600px class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
