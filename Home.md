@@ -45,10 +45,9 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 2. [Watch Deliverable 2 Presentation Video](https://youtu.be/0t0LnGn93Ek) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pdf)
 <br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/Deliverable2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-3. Deliverable 3 Technical Paper
-<br />3a. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%203/Deliverable3.pdf">View Technical Paper Draft as PDF</a>
-<br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%203/Deliverable3.docx">Download Technical Paper Draft as Word Document</a>
-<br />3c. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
+3. [Deliverable 3 Technical Paper Draft (View as PDF)](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
+<br />3a. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%203/Deliverable3.docx">Download Technical Paper Draft as Word Document</a>
+<br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
 4. [Watch Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Deliverable4Presentation.mp4">Click here to download mp4 File</a>
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pdf)
 <br />4b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
@@ -63,13 +62,14 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 [Application Demo](https://youtu.be/WwwtyLmdfE8)
 
 ### Application Manuals
-######Installation Manual
+**Installation Manual**
+<br/>
 [View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
-######User Manual
+**User Manual**
 [View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
 
 ### Technical Paper
-[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.pdf)| <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
+[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
 
 ***
 
@@ -92,7 +92,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 [User Stories Spreadsheet Excel File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx)
 
 ### Original SymCheck Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)| <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### SymCheck Application Test Cases
 [View Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
