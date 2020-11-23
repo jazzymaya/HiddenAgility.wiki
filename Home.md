@@ -59,7 +59,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
 ### Application Demo
-[Application Demo](https://youtu.be/WwwtyLmdfE8)
+[Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
 
 ### Application Manuals
 **Installation Manual**
