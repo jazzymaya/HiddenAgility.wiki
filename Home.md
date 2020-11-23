@@ -9,7 +9,7 @@ Our project for CS 691 is a web application called "SymCheck". This is a self-di
 ***
 
 ## Team Members
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub><sup>Jasmine</sup></sub><br />&nbsp;&nbsp;&nbsp;<sub><sup>Washington</sup></sub>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub><sup>Jasmine</sup></sub><br />&nbsp;&nbsp;&nbsp;<sub><sup>Washington</sup></sub><sub><sup>Sayema Islam</sup></sub>
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/HiddenAgilityCollage.jpg)
 &nbsp;&nbsp;&nbsp;<sub><sup><sub><sup>(<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</sup></sub></sup></sub>
 
