@@ -29,7 +29,7 @@ Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)
 
 
 
-<table border="0">
+<table style="width:100%">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg"><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
