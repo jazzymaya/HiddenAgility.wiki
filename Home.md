@@ -39,16 +39,16 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ## CS691, Fall 2020: Deliverables
 
 ### Presentations
-1. [Click here to watch Deliverable 1 Video Presentation](https://youtu.be/WXAEH9KPheY) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4)
+1. [Watch Deliverable 1 Video Presentation](https://youtu.be/WXAEH9KPheY) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4)
 <br />1a. [Deliverable 1 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 <br />1b. [Deliverable 1 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pptx)
-2. [Click here to watch Deliverable 2 Video Presentation](https://youtu.be/0t0LnGn93Ek) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4)
+2. [Watch Deliverable 2 Video Presentation](https://youtu.be/0t0LnGn93Ek) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2Presentation.mp4)
 <br />2a. [Deliverable 2 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pdf)
 <br />2b. [Deliverable 2 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Deliverable2.pptx)
 3. [Deliverable 3 Technical Paper](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.docx)
 <br />3a. [Deliverable 3 Technical Paper Draft PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
-4. [Click here to watch Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Deliverable4Presentation.mp4)
+4. [Watch Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28) | [Click here to download mp4 File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Deliverable4Presentation.mp4)
 <br />4a. [Deliverable 4 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pdf)
 <br />4b. [Deliverable 4 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pptx)
 
