@@ -64,7 +64,7 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ### Application Manuals
 **Installation Manual**
 <br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 <br/>
 <br/>
 **User Manual**
