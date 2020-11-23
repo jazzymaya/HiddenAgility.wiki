@@ -49,8 +49,8 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 <br />3a. [Deliverable 3 Technical Paper Draft PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3.pdf)
 <br />3b. [Deliverable 3 Retrospectives](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Deliverable3Retrospectives.pdf)
 4. [Deliverable 4 Video Presentation](https://youtu.be/0WzUhp-AT28)
-<br />4a. _PowerPoint PDF Coming Soon!_
-<br />4b. _Presentation File Coming Soon!_
+<br />4a. [Deliverable 4 PowerPoint PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pdf)
+<br />4b. [Deliverable 4 Presentation File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgility_Deliverable4Slides.pptx)
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
@@ -87,9 +87,9 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 <br/>
 [Story Pointing Board](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
 <br/>
-[User Stories Spreadsheet (PDF)](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf)
+[User Stories Spreadsheet PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf)
 <br/>
-[User Stories Spreadsheet (Excel File)](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx)
+[User Stories Spreadsheet Excel File](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx)
 
 ### Original SymCheck Acceptance Criteria
 [Acceptance Criteria PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf)
