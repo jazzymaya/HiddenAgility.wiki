@@ -44,15 +44,15 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 ### Application Manuals
 **Installation Manual**
 <br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 <br/>
 <br/>
 **User Manual**
 <br/>
-[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
+[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
 
 ### Technical Paper
-[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
+[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
 
 ***
 ***
@@ -112,12 +112,12 @@ _---Coming soon!---_
 <br/>
 [View Story Pointing Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
 <br/>
-[View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Stories.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Original SymCheck Acceptance Criteria
-[View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%202/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### SymCheck Application Test Cases
-[View Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
 
 ***
