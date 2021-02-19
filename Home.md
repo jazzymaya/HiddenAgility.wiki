@@ -4,7 +4,7 @@
 
 ## Project Description
 
-Our project for CS 691 is a web application called "SymCheck". This is a self-diagnosing, symptom checking application that allows users to upload a picture of their illness area and receive a diagnosis based on our Machine Learning algorithm. As an example, a user who thinks he or she has chickenpox would be able to upload an image of the illness and submit it to our application. The application would then tell the user if his or her condition actually identifies as chickenpox or not. 
+Our project for CS 691 and CS 692 is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. As an example, a user who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to our application. The application would then tell the user if his or her condition actually identifies as chickenpox or not. 
 
 ***
 
@@ -36,6 +36,44 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 
 ***
 
+## SymCheck Final Application Artifacts
+
+### Application Demo
+[Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
+
+### Application Manuals
+**Installation Manual**
+<br/>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+<br/>
+<br/>
+**User Manual**
+<br/>
+[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
+
+### Technical Paper
+[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
+
+***
+***
+
+## CS692, Spring 2021: Deliverables
+
+### Presentations
+1. _Deliverable 5 Presentation Coming Soon!_
+
+### Sprint Burndown Charts and Completed Tasks
+1. _Sprint 5 Burndown Coming Soon!_
+
+***
+
+## CS692, Spring 2021: Additional Project Artifacts
+
+_---Coming soon!---_
+
+***
+***
+
 ## CS691, Fall 2020: Deliverables
 
 ### Presentations
@@ -57,22 +95,6 @@ The backend of the SymCheck is implemented with Django as its web framework. And
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%202/Sprint2Burndown.pdf)
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
-
-### Application Demo
-[Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
-
-### Application Manuals
-**Installation Manual**
-<br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/HiddenAgilitySymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
-<br/>
-<br/>
-**User Manual**
-<br/>
-[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
-
-### Technical Paper
-[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
 
 ***
 
