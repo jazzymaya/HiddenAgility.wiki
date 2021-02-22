@@ -29,8 +29,10 @@ Our project for CS 691 and CS 692 is a web application called "SymCheck". This i
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshots.png)
 
 
-The frontend of SymCheck includes HTML, CSS, and Javascript. Users will be able to view and interact with SymCheck within all supported browsers.
-The backend of the SymCheck is implemented with Django as its web framework. And the machine learning algorithm developed has been implemented using the Keras library with TensorFlow as its backend engine.
+The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers.
+The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
+
+Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's list of technologies for the purposes of code collaboration as well as cloud-hosting services, and for the implementation of an AI-based Chatbot for fielding any user questions while using the site, respectively.
 
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.PNG)
 
