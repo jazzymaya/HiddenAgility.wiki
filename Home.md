@@ -62,7 +62,7 @@ Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's
 ## CS692, Spring 2021: Deliverables
 
 ### Presentations
-1. _--Deliverable 5 Presentation Video Coming Soon!--_
+1. [Watch Deliverable 5 Presentation Video](https://youtu.be/8IlPV0qRQhc)
 <br />1a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Deliverable5Slides.pdf)
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Slides.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 
