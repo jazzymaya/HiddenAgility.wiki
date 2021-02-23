@@ -6,6 +6,8 @@
 
 Our project for CS 691 and CS 692 is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. As an example, a user who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to our application. The application would then tell the user if his or her condition actually identifies as chickenpox or not. 
 
+You can visit our live SymCheck site at this link: https://SymCheck.jazzymaya.repl.co
+
 ***
 
 ## Team Members
