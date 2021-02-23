@@ -38,27 +38,6 @@ Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's
 
 ***
 
-## SymCheck Final Application Artifacts
-
-### Application Demo
-[Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
-
-### Application Manuals
-**Installation Manual**
-<br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
-<br/>
-<br/>
-**User Manual**
-<br/>
-[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
-
-### Technical Paper
-[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
-
-***
-***
-
 ## CS692, Spring 2021: Deliverables
 
 ### Presentations
@@ -69,13 +48,6 @@ Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 
-***
-
-## CS692, Spring 2021: Additional Project Artifacts
-
-_---Coming soon!---_
-
-***
 ***
 
 ## CS691, Fall 2020: Deliverables
@@ -100,28 +72,44 @@ _---Coming soon!---_
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
+### Final Application Demo
+[Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
+
 ***
 
-## CS691, Fall 2020: Additional Project Artifacts
+## Additional Project Artifacts
 
-### Original Product Personas
+### Product Personas
 [Persona 1](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%201.pdf)
 <br/>
 [Persona 2](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%202.pdf)
 <br/>
 [Persona 3](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Persona%203.pdf)
 
-### Original User Stories
+### User Stories
 [View User Stories Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/User%20Stories%20Board.pdf)
 <br/>
 [View Story Pointing Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
 <br/>
 [View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Stories.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
-### Original SymCheck Acceptance Criteria
+### SymCheck Acceptance Criteria
 [View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### SymCheck Application Test Cases
 [View Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
+
+### Application Manuals
+**Installation Manual**
+<br/>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+<br/>
+<br/>
+**User Manual**
+<br/>
+[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
+
+### Technical Paper
+[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
 
 ***
