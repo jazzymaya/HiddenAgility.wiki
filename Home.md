@@ -67,7 +67,7 @@ Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Slides.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
-1. _--Sprint 5 Burndown Coming Soon!--_
+1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 
 ***
 
