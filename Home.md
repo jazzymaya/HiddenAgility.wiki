@@ -16,7 +16,7 @@ You can visit our live SymCheck site at this link: https://SymCheck.jazzymaya.re
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width="100" class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" width="150"><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
-<td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="150"><br />Alan Singleton (<a href="as55450n@pace.edu">as55450n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="150"><br />Alan Singleton (<a href="mailto:as55450n@pace.edu">as55450n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="200"><br />Swapnil Kadekar <br  />(<a href="mailto:sk80199n@pace.edu">sk80199n@pace.edu</a>)</td>
