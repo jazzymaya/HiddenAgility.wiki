@@ -34,7 +34,7 @@ You can visit our live SymCheck site at this link: https://SymCheck.jazzymaya.re
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers.
 The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 
-Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's list of technologies for the purposes of code collaboration as well as cloud-hosting services, and for the implementation of an AI-based Chatbot for fielding any user questions while using the site, respectively.
+Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 were added to the SymCheck's list of technologies for the implementation of an AI-based Chatbot for fielding any user questions while using the site, as well as for the purposes of code collaboration and cloud-hosting services, respectively.
 
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.png)
 
