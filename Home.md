@@ -36,7 +36,7 @@ The backend of the SymCheck is implemented using Python, with Django as its web 
 
 Additionally, in semester 2, Repl.it and Dialogflow were added to the SymCheck's list of technologies for the purposes of code collaboration as well as cloud-hosting services, and for the implementation of an AI-based Chatbot for fielding any user questions while using the site, respectively.
 
-![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.PNG)
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.png)
 
 ***
 
