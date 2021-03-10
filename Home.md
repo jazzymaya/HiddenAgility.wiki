@@ -13,14 +13,14 @@ Our project for CS 691 and CS 692 is a web application called "SymCheck". This i
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width="100" class="center"><br />Jasmine Washington (<a href="mailto:jw42299p@pace.edu">jw42299p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" width="150"><br />Sayema Islam (<a href="mailto:si54044p@pace.edu">si54044p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="150"><br />Alan Singleton (<a href="mailto:as55450n@pace.edu">as55450n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/JasmineW.jpg" width="100" class="center"><br />Jasmine Washington (<a href="mailto:jasmine.m.washington@pace.edu">jasmine.m.washington@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Sayema.jpg" width="150"><br />Sayema Islam (<a href="mailto:sayema.islam@pace.edu">sayema.islam@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/AlanS.png" width="150"><br />Alan Singleton (<a href="mailto:alan.w.singleton@pace.edu">alan.w.singleton@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="200"><br />Swapnil Kadekar <br  />(<a href="mailto:sk80199n@pace.edu">sk80199n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width="240"><br />Morgan Franklin (<a href="mailto:mf31925p@pace.edu">mf31925p@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width="220"><br />Briana Figueroa (<a href="mailto:bf37913n@pace.edu">bf37913n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="200"><br />Swapnil Kadekar <br  />(<a href="mailto:swapnil.d.kadekar@pace.edu">swapnil.d.kadekar@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width="240"><br />Morgan Franklin (<a href="mailto:morgan.a.franklin@pace.edu">morgan.a.franklin@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width="220"><br />Briana Figueroa (<a href="mailto:briana.m.figueroa@pace.edu">briana.m.figueroa@pace.edu</a>)</td>
   </tr>
 </table>
 
