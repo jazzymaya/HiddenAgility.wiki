@@ -47,7 +47,7 @@ Additionally, in semester 2, Dialogflow was added to the SymCheck's list of tech
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Slides.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 2. _Deliverable 6 Presentation Video links coming soon!!!_
 <br />2a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/Deliverable6Slides.pdf)
-<br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/Deliverable6Slides.pdf">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/Deliverable6Slides.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
