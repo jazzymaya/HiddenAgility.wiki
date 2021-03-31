@@ -27,7 +27,8 @@ Our project for CS 691 and CS 692 is a web application called "SymCheck". This i
 ***
 
 ## Project Design
-![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshots.png)
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshotsPt1.png)
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshotsPt2.png)
 
 
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers.
