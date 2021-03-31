@@ -27,8 +27,7 @@ Our project for CS 691 and CS 692 is a web application called "SymCheck". This i
 ***
 
 ## Project Design
-![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshotsPt1.png)
-![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshotsPt2.png)
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymCheckScreenshots.png)
 
 
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers.
@@ -49,10 +48,14 @@ Additionally, in semester 2, Dialogflow was added to the SymCheck's list of tech
 2. [Watch Deliverable 6 Presentation Video](https://youtu.be/Z-9ewRpbecs) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/SymCheck%20Sprint6%20Presentation.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pdf)
 <br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+3. _Sprint 7 Presentation coming soon!_
+<br />3a. _Sprint 7 Slides PDF coming soon!_
+<br />3b. _Sprint 7 Slides PPT coming soon!_
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/Sprint6Report.pdf)
+3. _Sprint 7 Report Coming Soon_
 
 ***
 
