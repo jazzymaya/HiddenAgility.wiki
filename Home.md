@@ -55,7 +55,7 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/Sprint6Report.pdf)
-3. _Sprint 7 Report Coming Soon_
+3. [Sprint 7 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Sprint7Report.pdf)
 
 ***
 
