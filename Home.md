@@ -50,7 +50,7 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 <br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 3. _Sprint 7 Presentation coming soon!_
 <br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
-<br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
