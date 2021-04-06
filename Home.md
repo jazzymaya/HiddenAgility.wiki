@@ -47,10 +47,10 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Slides.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 2. [Watch Deliverable 6 Presentation Video](https://youtu.be/Z-9ewRpbecs) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/SymCheck%20Sprint6%20Presentation.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pdf)
-<br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 3. _Sprint 7 Presentation coming soon!_
-<br />3a. _Sprint 7 Slides PDF coming soon!_
-<br />3b. _Sprint 7 Slides PPT coming soon!_
+<br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
+<br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
