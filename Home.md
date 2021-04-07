@@ -48,7 +48,7 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 2. [Watch Deliverable 6 Presentation Video](https://youtu.be/Z-9ewRpbecs) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%206/SymCheck%20Sprint6%20Presentation.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/HiddenAgilitySprint6Slides.pdf)
 <br />2b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-3. [Watch Deliverable 7 Presentation Video](https://youtu.be/3RKXLr4a_lc)
+3. [Watch Deliverable 7 Presentation Video](https://youtu.be/3RKXLr4a_lc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.mp4">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
 <br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 
