@@ -43,6 +43,9 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 
 ## SymCheck Final Application Artifacts
 
+### SymCheck Final Presentation
+_Links for final presentation video coming soon!_
+
 ### Final Application Demo
 _Links for final application demo coming soon!_
 
@@ -61,7 +64,7 @@ _Links for final application demo coming soon!_
 
 ***
 
-## CS692, Spring 2021: Sprint Presentations
+## CS692, Spring 2021: Deliverables
 
 ### Presentations
 1. [Watch Deliverable 5 Presentation Video](https://youtu.be/8IlPV0qRQhc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Presentation.mp4">Click here to download mp4 File</a>
@@ -83,9 +86,12 @@ _Links for final application demo coming soon!_
 3. [Sprint 7 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Sprint7Report.pdf)
 4. _Sprint 8 Burndown and Completed Tasks coming soon!_
 
+### Semester 2 Application Demo
+_Links for final application demo coming soon!_
+
 ***
 
-## CS691, Fall 2020: Sprint Presentations
+## CS691, Fall 2020 Deliverables
 
 ### Presentations
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/WXAEH9KPheY) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4">Click here to download mp4 File</a>
