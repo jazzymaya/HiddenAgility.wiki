@@ -4,7 +4,9 @@
 
 ## Project Description
 
-Our project for CS 691 and CS 692 is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. As an example, a user who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to our application. The application would then tell the user if his or her condition actually identifies as chickenpox or not. 
+Our team's project for CS 691 and CS 692 at Pace University is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. As an example, a user/patient who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to our application in order to receive a probability estimation of how likely it is that he or she has chickenpox, and thus whether or not he or she should go to a healthcare facility, or can simply treat the ailment with home remedies. 
+
+Currently, the SymCheck application is able to accurately identify chickenpox (_varicella_) and Pink eye (_conjunctivitis_). and can be accessed live on your local web browser at: [](https://symcheck.msjasmine.repl.co/)
 
 
 ***
@@ -33,13 +35,33 @@ Our project for CS 691 and CS 692 is a web application called "SymCheck". This i
 The frontend of SymCheck is implemented using HTML, CSS, and Javascript. Users should thus be able to view and interact with SymCheck within all supported browsers.
 The backend of the SymCheck is implemented using Python, with Django as its web framework. And the machine learning algorithm developed for image-based classification has been implemented using the Keras library with TensorFlow as its backend engine.
 
-Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 were added to the SymCheck list of technologies for the implementation of an AI-based Chatbot to field user questions, and a code collaboration tool to allow for more seamless development by our team, respectively.
+Additionally, in the first half of semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 were added to the SymCheck list of technologies for the implementation of an AI-based Chatbot to field user questions, and a code collaboration tool to allow for more seamless development by our team, respectively. Then, in the second half of semester 2, AWS's Elastic Beanstalk and Certificate Manager (ACM), as well as Amazon Route 53 were added to our list of prevailing technologies for the purposes of deploying and scaling our application, allowing for secure browsing, and for establishing a unique, and more professional domain name for our live application, respectively.
 
 ![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Technologies.png)
 
 ***
 
-## CS692, Spring 2021: Deliverables
+## SymCheck Final Application Artifacts
+
+### Final Application Demo
+_Links for final application demo coming soon!_
+
+### Application Manuals
+**Installation Manual**
+<br/>
+[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+<br/>
+<br/>
+**User Manual**
+<br/>
+[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
+
+### Technical Paper
+[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
+
+***
+
+## CS692, Spring 2021: Sprint Presentations
 
 ### Presentations
 1. [Watch Deliverable 5 Presentation Video](https://youtu.be/8IlPV0qRQhc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Presentation.mp4">Click here to download mp4 File</a>
@@ -51,15 +73,19 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 3. [Watch Deliverable 7 Presentation Video](https://youtu.be/3RKXLr4a_lc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.mp4">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
 <br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+4. _Presentation video links coming soon!_
+<br />4a. _Link to view slides as pdf coming soon!_
+<br />4b. _Link to view slides as ppt coming soon!_
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/Sprint6Report.pdf)
 3. [Sprint 7 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Sprint7Report.pdf)
+4. _Sprint 8 Burndown and Completed Tasks coming soon!_
 
 ***
 
-## CS691, Fall 2020: Deliverables
+## CS691, Fall 2020: Sprint Presentations
 
 ### Presentations
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/WXAEH9KPheY) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4">Click here to download mp4 File</a>
@@ -81,7 +107,7 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Sprint3Burndown.pdf)
 4. [Sprint 4 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%204/Sprint4Burndown.pdf)
 
-### Final Application Demo
+### Semester 1 Application Demo
 [Watch Application Demo](https://youtu.be/WwwtyLmdfE8) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%204/SymCheckProjectDemo.mp4">Click here to download mp4 File</a>
 
 ***
@@ -107,18 +133,5 @@ Additionally, in semester 2, Dialogflow and Amazon Web Services (AWS)'s Cloud9 w
 
 ### SymCheck Application Test Cases
 [View Test Cases PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
-
-### Application Manuals
-**Installation Manual**
-<br/>
-[View Installation Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Installation%20Manual.docx">Download Installation Manual as Word Document</a>
-<br/>
-<br/>
-**User Manual**
-<br/>
-[View User Manual as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20User%20Manual.docx">Download User Manual as Word Document</a>
-
-### Technical Paper
-[View Final Technical Paper as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/Final%20Technical%20Paper.docx">Download Final Technical Paper as Word Document</a>
 
 ***
