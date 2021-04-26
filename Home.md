@@ -84,7 +84,7 @@ _Links for final application demo coming soon!_
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
 2. [Sprint 6 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%206/Sprint6Report.pdf)
 3. [Sprint 7 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Sprint7Report.pdf)
-4. _Sprint 8 Burndown and Completed Tasks coming soon!_
+4. [Sprint 8 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint8/Sprint8Report.pdf)
 
 ### Semester 2 Application Demo
 _Links for final application demo coming soon!_
