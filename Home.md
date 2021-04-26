@@ -6,7 +6,7 @@
 
 Our team's project for CS 691 and CS 692 at Pace University is a web application called "SymCheck". This is a self-diagnosing, symptom-checking application that allows users to upload a picture of their illness area and receive a diagnosis based on an original Machine Learning algorithm. As an example, a user/patient who thinks he or she has chickenpox would be able to upload an image of the affected area and submit it to our application in order to receive a probability estimation of how likely it is that he or she has chickenpox, and thus whether or not he or she should go to a healthcare facility, or can simply treat the ailment with home remedies. 
 
-Currently, the SymCheck application is able to accurately identify chickenpox (_varicella_) and Pink eye (_conjunctivitis_). and can be accessed live on your local web browser at: [https://symcheck.msjasmine.repl.co/](https://symcheck.msjasmine.repl.co/)
+Currently, the SymCheck application is able to accurately identify chickenpox (_varicella_) and Pink eye (_conjunctivitis_) and can be accessed live on your local web browser at: [https://symcheck.msjasmine.repl.co/](https://symcheck.msjasmine.repl.co/)
 
 
 ***
