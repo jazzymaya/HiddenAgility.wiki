@@ -86,9 +86,6 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 3. [Sprint 7 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Sprint7Report.pdf)
 4. [Sprint 8 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%208/Sprint8Report.pdf)
 
-### Semester 2 Application Demo
-_Links for final application demo coming soon!_
-
 ***
 
 ## CS691, Fall 2020 Deliverables
