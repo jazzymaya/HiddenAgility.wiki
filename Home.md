@@ -1,6 +1,4 @@
-<img src="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymbolIcon.png" width="48">
-
-# SymCheck - Pace University Capstone Project
+# SymCheck - Pace University Capstone Project <img src="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymbolIcon.png" width="48">
 
 ***
 
