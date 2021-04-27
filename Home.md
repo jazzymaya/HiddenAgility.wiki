@@ -47,7 +47,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 _Links for final presentation video coming soon!_
 
 ### Final Application Demo
-_Links for final application demo coming soon!_
+[Watch SymCheck Application Demo](https://youtu.be/Tej9-_LVUmE)
 
 ### Application Manuals
 **Installation Manual**
