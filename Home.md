@@ -1,4 +1,4 @@
-# SymCheck - Pace University Capstone Project
+![](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/SymbolIcon.png)# SymCheck - Pace University Capstone Project
 
 ***
 
