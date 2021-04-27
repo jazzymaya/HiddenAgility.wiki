@@ -44,7 +44,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 ## SymCheck Final Application Artifacts
 
 ### SymCheck Final Presentation
-_Links for final presentation video coming soon!_
+[Watch Final SymCheck Presentation](https://youtu.be/eLxEhPdee3E)
 
 ### Final Application Demo
 [Watch SymCheck Application Demo](https://youtu.be/Tej9-_LVUmE)
