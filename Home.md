@@ -44,10 +44,10 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 ## SymCheck Final Application Artifacts
 
 ### SymCheck Final Presentation
-[Watch Final SymCheck Presentation](https://youtu.be/eLxEhPdee3E)
+[Watch Final SymCheck Presentation](https://youtu.be/eLxEhPdee3E) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/Deliverable8Presentation.mp4">Click here to download mp4 File</a>
 
 ### Final Application Demo
-[Watch SymCheck Application Demo](https://youtu.be/Tej9-_LVUmE)
+[Watch SymCheck Application Demo](https://youtu.be/Tej9-_LVUmE) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/SymCheckFinalDemo.mp4">Click here to download mp4 File</a>
 
 ### Application Manuals
 **Installation Manual**
@@ -76,7 +76,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 3. [Watch Deliverable 7 Presentation Video](https://youtu.be/3RKXLr4a_lc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.mp4">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
 <br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-4. [Watch Deliverable 8 Presentation Video](https://youtu.be/eLxEhPdee3E)
+4. [Watch Deliverable 8 Presentation Video](https://youtu.be/eLxEhPdee3E) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/Deliverable8Presentation.mp4">Click here to download mp4 File</a>
 <br />4a. [View Deliverable 8 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%208/Deliverable8Slides.pdf)
 <br />4b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/Deliverable8Slides.pptx">Download Deliverable 8 Presentation Slides as PowerPoint</a>
 
@@ -88,7 +88,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 
 
 ### Semester 2 Application Demo
-[Watch Application Demo](https://youtu.be/Tej9-_LVUmE)
+[Watch Application Demo](https://youtu.be/Tej9-_LVUmE) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/SymCheckFinalDemo.mp4">Click here to download mp4 File</a>
 ***
 
 ## CS691, Fall 2020 Deliverables
