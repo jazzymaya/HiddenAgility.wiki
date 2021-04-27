@@ -77,8 +77,8 @@ _Links for final application demo coming soon!_
 <br />3a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pdf)
 <br />3b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%207/Deliverable7Presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 4. _Presentation video links coming soon!_
-<br />4a. _Link to view slides as pdf coming soon!_
-<br />4b. _Link to view slides as ppt coming soon!_
+<br />4a. [View Deliverable 8 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%208/Deliverable8Slides.pdf)
+<br />4b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%208/Deliverable8Slides.pptx">Download Deliverable 8 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 1. [Sprint 5 Burndown and Completed Tasks](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Sprint5Report.pdf)
