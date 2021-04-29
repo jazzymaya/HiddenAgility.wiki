@@ -132,7 +132,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 <br/>
 [View Story Pointing Board as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%203/Story%20Pointing%20Board.pdf)
 <br/>
-[View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheckUserStories.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheckUserStories.xlsx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheckUserStories.pdf) | <a id="raw-url" href="https://github.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheckUserStories.xlsx">Download User Stories as Excel Workbook</a>
 
 ### SymCheck Acceptance Criteria
 [View Acceptance Criteria as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Artifacts/SymCheck%20Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
