@@ -66,7 +66,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 
 ## CS692, Spring 2021: Deliverables
 
-### Presentations
+### Presentations (Sprint Reviews)
 1. [Watch Deliverable 5 Presentation Video](https://youtu.be/8IlPV0qRQhc) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Presentation.mp4">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%205/Deliverable5Slides.pdf)
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%205/Deliverable5Slides.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
@@ -93,7 +93,7 @@ Additionally, in the first half of semester 2, Dialogflow and Amazon Web Service
 
 ## CS691, Fall 2020 Deliverables
 
-### Presentations
+### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video](https://youtu.be/WXAEH9KPheY) | <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1Presentation.mp4">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/jazzymaya/HiddenAgility/blob/master/ProjectDocs/Sprint%201/Deliverable1.pdf)
 <br />1b. <a id="raw-url" href="https://raw.githubusercontent.com/jazzymaya/HiddenAgility/master/ProjectDocs/Sprint%201/Deliverable1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
