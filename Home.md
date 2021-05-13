@@ -22,7 +22,7 @@ Currently, the SymCheck application is able to accurately identify chickenpox (_
   <tr>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Swapnil.jpg" width="200"><br />Swapnil Kadekar <br  />(<a href="mailto:swapnil.d.kadekar@pace.edu">swapnil.d.kadekar@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Morgan.jpg" width="240"><br />Morgan Franklin (<a href="mailto:morgan.a.franklin@pace.edu">morgan.a.franklin@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/Briana.jpg" width="220"><br />Briana Figueroa (<a href="mailto:briana.m.figueroa@pace.edu">briana.m.figueroa@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/jazzymaya/HiddenAgility/blob/master/TeamPhotos/BrianaFigueroa.jpeg" width="220"><br />Briana Figueroa (<a href="mailto:briana.m.figueroa@pace.edu">briana.m.figueroa@pace.edu</a>)</td>
   </tr>
 </table>
 
